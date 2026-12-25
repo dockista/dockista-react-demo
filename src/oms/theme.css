@@ -1,0 +1,51 @@
+/* Order management: paper white on a soft grey, and one deep teal for what can be done. The
+   colours of states are muted, because most of what is on the screen is as it should be. */
+:root[data-theme='light'] {
+  --scheme: light;
+  --bg: #eff1f0;
+  --card: #ffffff;
+  --well: #f3f5f4;
+  --thumb: #ffffff;
+  --hover: #f1f4f3;
+  --line: #e1e5e3;
+  --line-soft: #edf0ee;
+  --line-strong: #cbd2cf;
+  --text: #17201e;
+  --text-2: #55615d;
+  --text-3: #66716d;
+  --accent: #0b625e;
+  --accent-text: #0b625e;
+  --on-accent: #ffffff;
+  --up: #37703a;
+  --down: #a93c30;
+  --warn: #83580f;
+  --glass: rgb(255 255 255 / 0.84);
+  --shadow: 0 18px 48px rgb(20 40 35 / 0.17), 0 2px 8px rgb(20 40 35 / 0.09);
+  --shadow-card: 0 1px 2px rgb(20 40 35 / 0.04);
+  --shadow-thumb: 0 1px 3px rgb(20 40 35 / 0.16);
+}
+:root[data-theme='dark'] {
+  --scheme: dark;
+  --bg: #0d100f;
+  --card: #171b1a;
+  --well: #202524;
+  --thumb: #3a413f;
+  --hover: #232928;
+  --line: #2a302e;
+  --line-soft: #212625;
+  --line-strong: #3d4643;
+  --text: #eff3f1;
+  --text-2: #a0aca8;
+  --text-3: #84908c;
+  --accent: #58c4b4;
+  --accent-text: #74d0c2;
+  --on-accent: #04211c;
+  --up: #86c98f;
+  --down: #f08e80;
+  --warn: #e0b25c;
+  --glass: rgb(32 37 36 / 0.82);
+  --shadow: 0 18px 50px rgb(0 0 0 / 0.5), 0 2px 8px rgb(0 0 0 / 0.35);
+  --shadow-card: none;
+  --shadow-thumb: 0 1px 3px rgb(0 0 0 / 0.35);
+}
+:root { --radius: 14px; }

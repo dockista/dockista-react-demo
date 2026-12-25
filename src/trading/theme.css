@@ -1,0 +1,50 @@
+/* Trading: near black without a hue, so that only prices have colour, and one clear blue. */
+:root[data-theme='dark'] {
+  --scheme: dark;
+  --bg: #08090b;
+  --card: #121417;
+  --well: #1b1e23;
+  --thumb: #333841;
+  --hover: #1f2329;
+  --line: #24282f;
+  --line-soft: #1b1f24;
+  --line-strong: #353b45;
+  --text: #f2f4f7;
+  --text-2: #969eab;
+  --text-3: #737c8a;
+  --accent: #4b9eff;
+  --accent-text: #74b4ff;
+  --on-accent: #04101f;
+  --up: #2ed3a0;
+  --down: #ff6474;
+  --warn: #f5b84a;
+  --glass: rgb(28 31 37 / 0.78);
+  --shadow: 0 18px 50px rgb(0 0 0 / 0.55), 0 2px 8px rgb(0 0 0 / 0.4);
+  --shadow-card: inset 0 0 0 1px #1c2026;
+  --shadow-thumb: 0 1px 3px rgb(0 0 0 / 0.4);
+}
+:root[data-theme='light'] {
+  --scheme: light;
+  --bg: #eceef1;
+  --card: #ffffff;
+  --well: #eff1f4;
+  --thumb: #ffffff;
+  --hover: #f0f2f5;
+  --line: #e2e5ea;
+  --line-soft: #eef0f3;
+  --line-strong: #cfd4db;
+  --text: #14171c;
+  --text-2: #5b6472;
+  --text-3: #6b7482;
+  --accent: #0a69da;
+  --accent-text: #0a5fc4;
+  --on-accent: #ffffff;
+  --up: #067a57;
+  --down: #cc2f42;
+  --warn: #8f5b00;
+  --glass: rgb(255 255 255 / 0.82);
+  --shadow: 0 18px 50px rgb(20 28 40 / 0.2), 0 2px 8px rgb(20 28 40 / 0.1);
+  --shadow-card: 0 1px 2px rgb(20 28 40 / 0.05), inset 0 0 0 1px #e3e6eb;
+  --shadow-thumb: 0 1px 3px rgb(20 28 40 / 0.16);
+}
+:root { --radius: 12px; }
